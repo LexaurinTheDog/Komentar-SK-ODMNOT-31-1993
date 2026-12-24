@@ -141,7 +141,7 @@ Sadzobník je členený na **položky A až N**:
 - **F** až **I** – nahliadnutie do spisov, zaslanie spisu, výpisy, odpisy a potvrdenia zo spisov,
 - **J** – registrácie v Notárskom centrálnom registri záložných práv (pásmové pevné sumy podľa výšky zabezpečovanej pohľadávky),
 - **K** a **L** – Notársky centrálny register dražieb a Notársky centrálny register listín,
-- **M** – vydanie štandardného viacjazyčného formulára podľa nariadenia (EÚ) 2016/1991,
+- **M** – vydanie štandardného viacjazyčného formulára podľa nariadenia Európskeho parlamentu a Rady (EÚ) 2016/1991 zo 6. júla 2016 (číslo tak, ako ho uvádza príloha; nariadenie s týmto dátumom a názvom je v Úradnom vestníku EÚ L 200 publikované pod číslom (EÚ) 2016/1191),
 - **N** – návrhy na registráciu (prvozápis akciovej spoločnosti, inej právnickej osoby alebo podniku, zmena právnej formy, zmena zápisu), na ktoré nadväzuje § 20 ods. 2 o odmene registrátora.
 
 Prílohu treba aplikovať spolu s paragrafovým znením: základ podľa § 3 a § 4, zvýšenie podľa § 6, pomerná odmena a strata nároku podľa § 7 a § 8, hotové výdavky podľa § 9, zaokrúhlenie podľa § 22 a daň z pridanej hodnoty podľa § 23b. Odkazy na poznámky pod čiarou [5b] a [6] v zozname poznámok pochádzajú z prílohy (informačné systémy verejnej správy pri položke C, oprávnené osoby pri položke F).
